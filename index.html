@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carolina Rocha Duarte — Painel de Carreira</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<header class="topbar">
+  <div class="topbar__tag">TAG&nbsp;CRD-01</div>
+  <nav class="topbar__nav">
+    <button class="navlink active" data-target="view-cv">Currículo</button>
+    <button class="navlink" data-target="view-jobs">Vagas</button>
+  </nav>
+  <button class="lang-toggle" id="langToggle" aria-label="Alternar idioma">
+    <span class="lang-toggle__opt active" data-lang="pt">PT</span>
+    <span class="lang-toggle__sep">/</span>
+    <span class="lang-toggle__opt" data-lang="en">EN</span>
+  </button>
+</header>
+
+<!-- ============ VIEW: CV ============ -->
+<main class="view active" id="view-cv">
+
+  <section class="hero">
+    <div class="hero__gauge" aria-hidden="true">
+      <svg viewBox="0 0 200 200" class="gauge-ring">
+        <circle cx="100" cy="100" r="88" class="gauge-ring__track" />
+        <circle cx="100" cy="100" r="88" class="gauge-ring__fill" style="--pct: 0.92" />
+      </svg>
+      <div class="hero__gauge-label">
+        <span class="hero__gauge-num">5+</span>
+        <span class="hero__gauge-unit" data-i18n="hero.years">anos</span>
+      </div>
+    </div>
+
+    <div class="hero__main">
+      <p class="eyebrow">TAG&nbsp;CRD-01 — REGISTRO&nbsp;PROFISSIONAL</p>
+      <h1 class="hero__name">Carolina Rocha&nbsp;Duarte</h1>
+      <p class="hero__role" data-i18n="hero.role">Engenheira de Produção · Oil&nbsp;&amp;&nbsp;Gas</p>
+      <p class="hero__sub" data-i18n="hero.sub">Engenharia de Operações Offshore — FPSO · Cadeia de Suprimentos · Conformidade SGSO/ANP</p>
+
+      <div class="hero__meta">
+        <div class="meta-item">
+          <span class="meta-item__label" data-i18n="hero.location">Localização</span>
+          <span class="meta-item__value">Rio de Janeiro, RJ</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-item__label" data-i18n="hero.crea">Registro</span>
+          <span class="meta-item__value">CREA-RJ</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-item__label" data-i18n="hero.lang">Idiomas</span>
+          <span class="meta-item__value" data-i18n="hero.langval">Português · Inglês fluente (TOEFL iBT)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUMMARY -->
+  <section class="block">
+    <div class="block__head">
+      <span class="block__tag">CV-01</span>
+      <h2 data-i18n="summary.title">Perfil</h2>
+    </div>
+    <p class="block__text" data-i18n="summary.text">
+      Engenheira de Produção com mais de 5 anos de experiência em Oil &amp; Gas, atuando no desenvolvimento
+      de operações offshore em unidades FPSO, sondas e cadeia de suprimentos de projetos EPCI. Histórico
+      consolidado em redução de não conformidades, automação de relatórios regulatórios (ANP/SGSO) e geração
+      de economia mensurável em escopo de suprimentos. Em busca de recolocação profissional no Rio de Janeiro,
+      com objetivo de se tornar referência sênior em engenharia topside de FPSO no contexto de transição
+      energética e Net Zero.
+    </p>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="block">
+    <div class="block__head">
+      <span class="block__tag">CV-02</span>
+      <h2 data-i18n="exp.title">Experiência Profissional</h2>
+    </div>
+
+    <div class="timeline">
+
+      <article class="job">
+        <div class="job__rail">
+          <span class="job__dot"></span>
+        </div>
+        <div class="job__body">
+          <div class="job__row">
+            <h3 class="job__role" data-i18n="exp.prio1.role">Offshore Quality Engineer</h3>
+            <span class="job__period">2022 — 2024</span>
+          </div>
+          <p class="job__company">PRIO · FPSO Forte / Polvo&nbsp;Alfa / King&nbsp;Maker</p>
+          <ul class="job__list">
+            <li data-i18n="exp.prio1.b1">Liderou ações de qualidade offshore, alcançando redução de aproximadamente 70% no volume de não conformidades (RNC) registradas em campanhas sucessivas.</li>
+            <li data-i18n="exp.prio1.b2">Reduziu em cerca de 97% o tempo de tramitação de MOCs (Management of Change), via reestruturação de fluxo documental.</li>
+            <li data-i18n="exp.prio1.b3">Administrou base de mais de 1.004 documentos técnicos sob normas regulatórias ANP, ISM Code e ABS.</li>
+            <li data-i18n="exp.prio1.b4">Desenvolveu automações em VBA para relatórios de conformidade SGSO e submissões à ANP, eliminando retrabalho manual.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="job__rail">
+          <span class="job__dot"></span>
+        </div>
+        <div class="job__body">
+          <div class="job__row">
+            <h3 class="job__role" data-i18n="exp.prio2.role">Operations Engineering Trainee</h3>
+            <span class="job__period">2021 — 2022</span>
+          </div>
+          <p class="job__company">PRIO</p>
+          <ul class="job__list">
+            <li data-i18n="exp.prio2.b1">Apoiou engenharia de operações em unidades offshore, com foco em P&amp;ID, HAZID/HAZOP e adequação a normas NR-37/35/33/13/10/6.</li>
+            <li data-i18n="exp.prio2.b2">Participou de rotações offshore em FPSO e sonda, acompanhando rotinas operacionais e auditorias de segurança.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="job__rail">
+          <span class="job__dot"></span>
+        </div>
+        <div class="job__body">
+          <div class="job__row">
+            <h3 class="job__role" data-i18n="exp.subsea.role">Supply Chain Analyst</h3>
+            <span class="job__period">2019 — 2021</span>
+          </div>
+          <p class="job__company">Subsea7 · Projeto Mero3 (EPCI)</p>
+          <ul class="job__list">
+            <li data-i18n="exp.subsea.b1">Atuou na cadeia de suprimentos do projeto EPCI Mero3, gerando economia superior a USD 100 mil através de renegociação e otimização de fornecedores.</li>
+            <li data-i18n="exp.subsea.b2">Utilizou SAP MM e Ariba na gestão de pedidos, contratos e acompanhamento logístico de materiais críticos.</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="block">
+    <div class="block__head">
+      <span class="block__tag">CV-03</span>
+      <h2 data-i18n="edu.title">Formação</h2>
+    </div>
+    <div class="grid-cards">
+      <div class="card">
+        <p class="card__eyebrow" data-i18n="edu.grad">Graduação</p>
+        <h3 data-i18n="edu.puc">Engenharia de Produção</h3>
+        <p class="card__sub">PUC-Rio</p>
+      </div>
+      <div class="card">
+        <p class="card__eyebrow" data-i18n="edu.exchange">Intercâmbio</p>
+        <h3 data-i18n="edu.pforzheim">Hochschule Pforzheim</h3>
+        <p class="card__sub" data-i18n="edu.germany">Alemanha</p>
+      </div>
+      <div class="card">
+        <p class="card__eyebrow" data-i18n="edu.postgrad">Pós-graduação (em andamento)</p>
+        <h3 data-i18n="edu.ufrj">Eng. de Petróleo e Energias Renováveis em Sistemas Offshore</h3>
+        <p class="card__sub">Escola Politécnica · UFRJ</p>
+      </div>
+      <div class="card">
+        <p class="card__eyebrow" data-i18n="edu.postgrad">Pós-graduação (em andamento)</p>
+        <h3 data-i18n="edu.ipetec">Equipamentos Onshore &amp; Offshore</h3>
+        <p class="card__sub">IPETEC</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="block">
+    <div class="block__head">
+      <span class="block__tag">CV-04</span>
+      <h2 data-i18n="skills.title">Competências</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skills-col">
+        <p class="skills-col__label" data-i18n="skills.technical">Técnicas &amp; Normas</p>
+        <div class="chips">
+          <span class="chip">FPSO</span>
+          <span class="chip">SGSO</span>
+          <span class="chip">ANP</span>
+          <span class="chip">REPETRO</span>
+          <span class="chip">MOC</span>
+          <span class="chip">RNC</span>
+          <span class="chip">P&amp;ID</span>
+          <span class="chip">PI Vision</span>
+          <span class="chip">HAZID / HAZOP</span>
+          <span class="chip">ISM Code</span>
+          <span class="chip">ABS</span>
+          <span class="chip">NR-37 / 35 / 33 / 13 / 10 / 6</span>
+        </div>
+      </div>
+      <div class="skills-col">
+        <p class="skills-col__label" data-i18n="skills.tools">Ferramentas</p>
+        <div class="chips">
+          <span class="chip">Excel Avançado + VBA</span>
+          <span class="chip">Power BI</span>
+          <span class="chip">SAP MM</span>
+          <span class="chip">Ariba</span>
+        </div>
+      </div>
+      <div class="skills-col">
+        <p class="skills-col__label" data-i18n="skills.languages">Idiomas</p>
+        <div class="chips">
+          <span class="chip" data-i18n="skills.pt">Português — nativo</span>
+          <span class="chip" data-i18n="skills.en">Inglês — fluente (TOEFL iBT)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="cv-footer">
+    <p data-i18n="footer.note">Painel pessoal de carreira — atualizado continuamente.</p>
+  </footer>
+
+</main>
+
+<!-- ============ VIEW: JOBS ============ -->
+<main class="view" id="view-jobs">
+
+  <section class="jobs-head">
+    <p class="eyebrow">TAG&nbsp;CRD-02 — MONITORAMENTO</p>
+    <h1 data-i18n="jobs.title">Vagas em Acompanhamento</h1>
+    <p class="block__text" data-i18n="jobs.sub">
+      Registro manual das oportunidades em análise, com percentual de compatibilidade calculado a partir
+      da aderência entre o currículo e os requisitos de cada vaga.
+    </p>
+  </section>
+
+  <section class="jobs-toolbar">
+    <button class="btn btn--primary" id="btnAddJob" data-i18n="jobs.add">+ Nova vaga</button>
+    <div class="jobs-filter" id="jobsFilter">
+      <button class="filter-chip active" data-status="all" data-i18n="jobs.filter.all">Todas</button>
+      <button class="filter-chip" data-status="aplicada" data-i18n="jobs.filter.applied">Aplicada</button>
+      <button class="filter-chip" data-status="entrevista" data-i18n="jobs.filter.interview">Entrevista</button>
+      <button class="filter-chip" data-status="aguardando" data-i18n="jobs.filter.waiting">Aguardando</button>
+      <button class="filter-chip" data-status="rejeitada" data-i18n="jobs.filter.rejected">Rejeitada</button>
+      <button class="filter-chip" data-status="oferta" data-i18n="jobs.filter.offer">Oferta</button>
+    </div>
+  </section>
+
+  <section class="jobs-list" id="jobsList"></section>
+
+  <p class="jobs-empty" id="jobsEmpty" style="display:none" data-i18n="jobs.empty">
+    Nenhuma vaga nesta categoria ainda. Clique em "Nova vaga" para cadastrar.
+  </p>
+
+</main>
+
+<!-- ============ MODAL: ADD/EDIT JOB ============ -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal__head">
+      <span class="block__tag">FORM-01</span>
+      <h2 id="modalTitle" data-i18n="modal.title.add">Nova vaga</h2>
+      <button class="modal__close" id="modalClose" aria-label="Fechar">×</button>
+    </div>
+
+    <form id="jobForm" class="modal__form">
+      <input type="hidden" id="jobId" />
+
+      <div class="field">
+        <label for="jobCompany" data-i18n="form.company">Empresa</label>
+        <input type="text" id="jobCompany" required placeholder="Ex.: TCS">
+      </div>
+
+      <div class="field">
+        <label for="jobRole" data-i18n="form.role">Cargo</label>
+        <input type="text" id="jobRole" required placeholder="Ex.: Project Controls Specialist">
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="jobPct" data-i18n="form.pct">Compatibilidade (%)</label>
+          <input type="number" id="jobPct" min="0" max="100" placeholder="85">
+        </div>
+        <div class="field">
+          <label for="jobStatus" data-i18n="form.status">Status</label>
+          <select id="jobStatus">
+            <option value="aguardando" data-i18n="jobs.filter.waiting">Aguardando</option>
+            <option value="aplicada" data-i18n="jobs.filter.applied">Aplicada</option>
+            <option value="entrevista" data-i18n="jobs.filter.interview">Entrevista</option>
+            <option value="oferta" data-i18n="jobs.filter.offer">Oferta</option>
+            <option value="rejeitada" data-i18n="jobs.filter.rejected">Rejeitada</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="jobDate" data-i18n="form.date">Data da aplicação</label>
+          <input type="date" id="jobDate">
+        </div>
+        <div class="field">
+          <label for="jobLink" data-i18n="form.link">Link da vaga</label>
+          <input type="url" id="jobLink" placeholder="https://...">
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="jobNotes" data-i18n="form.notes">Notas</label>
+        <textarea id="jobNotes" rows="3" placeholder=""></textarea>
+      </div>
+
+      <div class="modal__actions">
+        <button type="button" class="btn btn--ghost" id="btnDeleteJob" data-i18n="form.delete" style="display:none">Excluir</button>
+        <div class="modal__actions-right">
+          <button type="button" class="btn btn--ghost" id="btnCancelJob" data-i18n="form.cancel">Cancelar</button>
+          <button type="submit" class="btn btn--primary" data-i18n="form.save">Salvar</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="i18n.js"></script>
+<script src="jobs-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

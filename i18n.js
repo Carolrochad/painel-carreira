@@ -1,0 +1,147 @@
+const I18N = {
+  pt: {
+    "hero.years": "anos",
+    "hero.role": "Engenheira de Produção · Oil & Gas",
+    "hero.sub": "Engenharia de Operações Offshore — FPSO · Cadeia de Suprimentos · Conformidade SGSO/ANP",
+    "hero.location": "Localização",
+    "hero.crea": "Registro",
+    "hero.lang": "Idiomas",
+    "hero.langval": "Português · Inglês fluente (TOEFL iBT)",
+
+    "summary.title": "Perfil",
+    "summary.text": "Engenheira de Produção com mais de 5 anos de experiência em Oil & Gas, atuando no desenvolvimento de operações offshore em unidades FPSO, sondas e cadeia de suprimentos de projetos EPCI. Histórico consolidado em redução de não conformidades, automação de relatórios regulatórios (ANP/SGSO) e geração de economia mensurável em escopo de suprimentos. Em busca de recolocação profissional no Rio de Janeiro, com objetivo de se tornar referência sênior em engenharia topside de FPSO no contexto de transição energética e Net Zero.",
+
+    "exp.title": "Experiência Profissional",
+    "exp.prio1.role": "Offshore Quality Engineer",
+    "exp.prio1.b1": "Liderou ações de qualidade offshore, alcançando redução de aproximadamente 70% no volume de não conformidades (RNC) registradas em campanhas sucessivas.",
+    "exp.prio1.b2": "Reduziu em cerca de 97% o tempo de tramitação de MOCs (Management of Change), via reestruturação de fluxo documental.",
+    "exp.prio1.b3": "Administrou base de mais de 1.004 documentos técnicos sob normas regulatórias ANP, ISM Code e ABS.",
+    "exp.prio1.b4": "Desenvolveu automações em VBA para relatórios de conformidade SGSO e submissões à ANP, eliminando retrabalho manual.",
+
+    "exp.prio2.role": "Operations Engineering Trainee",
+    "exp.prio2.b1": "Apoiou engenharia de operações em unidades offshore, com foco em P&ID, HAZID/HAZOP e adequação a normas NR-37/35/33/13/10/6.",
+    "exp.prio2.b2": "Participou de rotações offshore em FPSO e sonda, acompanhando rotinas operacionais e auditorias de segurança.",
+
+    "exp.subsea.role": "Supply Chain Analyst",
+    "exp.subsea.b1": "Atuou na cadeia de suprimentos do projeto EPCI Mero3, gerando economia superior a USD 100 mil através de renegociação e otimização de fornecedores.",
+    "exp.subsea.b2": "Utilizou SAP MM e Ariba na gestão de pedidos, contratos e acompanhamento logístico de materiais críticos.",
+
+    "edu.title": "Formação",
+    "edu.grad": "Graduação",
+    "edu.puc": "Engenharia de Produção",
+    "edu.exchange": "Intercâmbio",
+    "edu.pforzheim": "Hochschule Pforzheim",
+    "edu.germany": "Alemanha",
+    "edu.postgrad": "Pós-graduação (em andamento)",
+    "edu.ufrj": "Eng. de Petróleo e Energias Renováveis em Sistemas Offshore",
+    "edu.ipetec": "Equipamentos Onshore & Offshore",
+
+    "skills.title": "Competências",
+    "skills.technical": "Técnicas & Normas",
+    "skills.tools": "Ferramentas",
+    "skills.languages": "Idiomas",
+    "skills.pt": "Português — nativo",
+    "skills.en": "Inglês — fluente (TOEFL iBT)",
+
+    "footer.note": "Painel pessoal de carreira — atualizado continuamente.",
+
+    "jobs.title": "Vagas em Acompanhamento",
+    "jobs.sub": "Registro manual das oportunidades em análise, com percentual de compatibilidade calculado a partir da aderência entre o currículo e os requisitos de cada vaga.",
+    "jobs.add": "+ Nova vaga",
+    "jobs.empty": 'Nenhuma vaga nesta categoria ainda. Clique em "Nova vaga" para cadastrar.',
+    "jobs.filter.all": "Todas",
+    "jobs.filter.applied": "Aplicada",
+    "jobs.filter.interview": "Entrevista",
+    "jobs.filter.waiting": "Aguardando",
+    "jobs.filter.rejected": "Rejeitada",
+    "jobs.filter.offer": "Oferta",
+
+    "modal.title.add": "Nova vaga",
+    "modal.title.edit": "Editar vaga",
+    "form.company": "Empresa",
+    "form.role": "Cargo",
+    "form.pct": "Compatibilidade (%)",
+    "form.status": "Status",
+    "form.date": "Data da aplicação",
+    "form.link": "Link da vaga",
+    "form.notes": "Notas",
+    "form.delete": "Excluir",
+    "form.cancel": "Cancelar",
+    "form.save": "Salvar",
+
+    "noDate": "sem data"
+  },
+
+  en: {
+    "hero.years": "years",
+    "hero.role": "Production Engineer · Oil & Gas",
+    "hero.sub": "Offshore Operations Engineering — FPSO · Supply Chain · SGSO/ANP Compliance",
+    "hero.location": "Location",
+    "hero.crea": "License",
+    "hero.lang": "Languages",
+    "hero.langval": "Portuguese (native) · Fluent English (TOEFL iBT)",
+
+    "summary.title": "Profile",
+    "summary.text": "Production Engineer with 5+ years of experience in Oil & Gas, working on offshore operations development across FPSO units, drilling rigs, and EPCI project supply chains. Proven track record in nonconformance reduction, regulatory reporting automation (ANP/SGSO), and measurable cost savings in supply chain scope. Currently seeking new opportunities in Rio de Janeiro, with a 5-year goal of becoming a senior reference in topside FPSO engineering within the energy transition / Net Zero context.",
+
+    "exp.title": "Professional Experience",
+    "exp.prio1.role": "Offshore Quality Engineer",
+    "exp.prio1.b1": "Led offshore quality initiatives, achieving an approximate 70% reduction in nonconformance reports (NCRs) across successive campaigns.",
+    "exp.prio1.b2": "Reduced MOC (Management of Change) processing time by roughly 97% through document workflow restructuring.",
+    "exp.prio1.b3": "Managed a repository of over 1,004 technical documents under ANP, ISM Code, and ABS regulatory standards.",
+    "exp.prio1.b4": "Built VBA automations for SGSO compliance reporting and ANP submissions, eliminating manual rework.",
+
+    "exp.prio2.role": "Operations Engineering Trainee",
+    "exp.prio2.b1": "Supported operations engineering on offshore units, focusing on P&ID, HAZID/HAZOP, and compliance with NR-37/35/33/13/10/6 standards.",
+    "exp.prio2.b2": "Completed offshore rotations on FPSO and rig assets, supporting operational routines and safety audits.",
+
+    "exp.subsea.role": "Supply Chain Analyst",
+    "exp.subsea.b1": "Worked across the EPCI Mero3 project supply chain, delivering savings exceeding USD 100K through supplier renegotiation and optimization.",
+    "exp.subsea.b2": "Used SAP MM and Ariba to manage purchase orders, contracts, and logistics tracking for critical materials.",
+
+    "edu.title": "Education",
+    "edu.grad": "Bachelor's Degree",
+    "edu.puc": "Production Engineering",
+    "edu.exchange": "Exchange Program",
+    "edu.pforzheim": "Hochschule Pforzheim",
+    "edu.germany": "Germany",
+    "edu.postgrad": "Postgraduate (in progress)",
+    "edu.ufrj": "Petroleum Engineering & Renewable Energies in Offshore Systems",
+    "edu.ipetec": "Onshore & Offshore Equipment",
+
+    "skills.title": "Skills",
+    "skills.technical": "Technical & Standards",
+    "skills.tools": "Tools",
+    "skills.languages": "Languages",
+    "skills.pt": "Portuguese — native",
+    "skills.en": "English — fluent (TOEFL iBT)",
+
+    "footer.note": "Personal career dashboard — continuously updated.",
+
+    "jobs.title": "Jobs Being Tracked",
+    "jobs.sub": "Manually logged opportunities under review, with a compatibility score based on the match between the résumé and each role's requirements.",
+    "jobs.add": "+ New job",
+    "jobs.empty": 'No jobs in this category yet. Click "New job" to add one.',
+    "jobs.filter.all": "All",
+    "jobs.filter.applied": "Applied",
+    "jobs.filter.interview": "Interview",
+    "jobs.filter.waiting": "Waiting",
+    "jobs.filter.rejected": "Rejected",
+    "jobs.filter.offer": "Offer",
+
+    "modal.title.add": "New job",
+    "modal.title.edit": "Edit job",
+    "form.company": "Company",
+    "form.role": "Role",
+    "form.pct": "Compatibility (%)",
+    "form.status": "Status",
+    "form.date": "Application date",
+    "form.link": "Job link",
+    "form.notes": "Notes",
+    "form.delete": "Delete",
+    "form.cancel": "Cancel",
+    "form.save": "Save",
+
+    "noDate": "no date"
+  }
+};
